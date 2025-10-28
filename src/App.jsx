@@ -3,7 +3,7 @@ import Header from './components/header.jsx';
 import About from './components/about.jsx';
 import Projects from './components/projects.jsx';
 import Contact from './components/contact.jsx';
-// Import file CSS của bạn (ví dụ: ./App.css)
+
 import './App.css';
 import backgroundImage from './assets/background.jpg';
 
